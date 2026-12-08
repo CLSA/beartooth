@@ -109,9 +109,9 @@ export class CN_history_participant extends classes.CN_history_participant {
                   }`,
                 description:
                   `A ${null == row.address_id ? "site" : "home"} appointment scheduled for this time has ${
-                    "completed" == row.outcome ?  "been met" :
-                    "cancelled" == row.outcome ?  "been cancelled" :
-                    "rescheduled" == row.outcome ?  "been rescheduled" :
+                    "completed" == row.outcome ? "been met" :
+                    "cancelled" == row.outcome ? "been cancelled" :
+                    "rescheduled" == row.outcome ? "been rescheduled" :
                     "not been met"
                   }.`,
               });
