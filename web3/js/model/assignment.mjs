@@ -374,7 +374,7 @@ class CN_element_script_control extends CN_element_card {
           },
         });
       } else {
-        row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-9">Loading...</div>`));
+        row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-sm-9">Loading...</div>`));
       }
       interface_el.append(row_el);
     });
@@ -1037,8 +1037,8 @@ export class CN_control_assignment extends CN_action_list {
 
     details_props.forEach(prop => {
       const row_el = this.constructor.html('<div class="row"></div>');
-      CN_element_label.append(row_el, { class: "col-4 pt-0 pb-1", value: prop.title });
-      row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-8"></div>`));
+      CN_element_label.append(row_el, { class: "col-sm-4 pt-0 pb-1", value: prop.title });
+      row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-sm-8"></div>`));
       details_el.append(row_el);
     });
 
@@ -1054,8 +1054,8 @@ export class CN_control_assignment extends CN_action_list {
 
     active_assignment_props.forEach(prop => {
       const row_el = this.constructor.html('<div class="row"></div>');
-      CN_element_label.append(row_el, { class: "col-4 pt-0 pb-1", value: prop.title });
-      row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-8"></div>`));
+      CN_element_label.append(row_el, { class: "col-sm-4 pt-0 pb-1", value: prop.title });
+      row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-sm-8"></div>`));
       active_assignment_el.append(row_el);
     });
 
@@ -1072,8 +1072,8 @@ export class CN_control_assignment extends CN_action_list {
 
     previous_assignment_props.forEach(prop => {
       const row_el = this.constructor.html('<div class="row"></div>');
-      CN_element_label.append(row_el, { class: "col-4 pt-0 pb-1", value: prop.title });
-      row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-8"></div>`));
+      CN_element_label.append(row_el, { class: "col-sm-4 pt-0 pb-1", value: prop.title });
+      row_el.append(this.constructor.html(`<div name="${prop.name}" class="col-sm-8"></div>`));
       previous_assignment_el.append(row_el);
     });
 
@@ -1089,7 +1089,7 @@ export class CN_control_assignment extends CN_action_list {
 
     this.#assignment_footer_el = this.constructor.html(`
       <div>
-        <div name="navigation" class="btn-group d-flex w-100 pb-1" role="group">
+        <div name="navigation" class="btn-group flex-wrap d-flex w-100 pb-1" role="group">
           <button
             type="button"
             class="btn btn-light btn-outline-primary"
